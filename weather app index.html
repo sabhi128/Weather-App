@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SkyNow Weather App</title>
+  <link rel="stylesheet" href="weather app.css">
+</head>
+<body>
+  <!-- Sky Effects -->
+  <div class="animated-bg">
+    <div class="cloud" style="width:100px; height:60px; top:50px; left:0;"></div>
+    <div class="cloud" style="width:120px; height:70px; top:120px; left:-150px; animation-delay: 15s;"></div>
+    <div class="cloud" style="width:90px; height:50px; top:200px; left:-300px; animation-delay: 30s;"></div>
+  </div>
+  <div class="sky-object" id="skyObject"></div>
+
+  <!-- Weather App UI -->
+  <div class="weather-app">
+    <h1>SkyNow Weather</h1>
+    <input type="text" id="cityInput" placeholder="Enter city name" />
+    <button onclick="getWeather()">Get Weather</button>
+
+    <div class="toggle">
+      <label for="unitToggle">Show in °F</label>
+      <input type="checkbox" id="unitToggle" onchange="toggleUnit()" />
+    </div>
+
+    <div id="weatherResult"></div>
+  </div>
+
+  <script src="weather app script.js"></script>
+</body>
+</html>
